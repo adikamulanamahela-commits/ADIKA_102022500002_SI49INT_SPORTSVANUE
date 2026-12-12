@@ -36,3 +36,6 @@ Route::post('/logout', function (Request $request) {
         ? redirect()->route('login')
         : redirect('/');
     })->name('logout');
+    Route::get('/api/alat-olahraga', function () {
+    return \App\Models\AlatOlahraga::all();
+});
